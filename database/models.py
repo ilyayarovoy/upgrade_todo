@@ -27,4 +27,3 @@ class Task(Base):
      is_done: Mapped[bool] = mapped_column(Boolean, default=False)
      user_id: Mapped[int] = mapped_column(ForeignKey("users.id"))
      user: Mapped["User"] = relationship(back_populates="tasks")
-
